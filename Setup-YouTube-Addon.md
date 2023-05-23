@@ -13,8 +13,11 @@ After creating project and enabling `YouTube Data API` do the following..
 
 ## Keys (Google)
 At the left there is `Credentials` (Click on it)
+
 The video above is for `API Key` but you need also to create `OAuth 2.0 Client ID`
+
 both can be created from `Create Credentials`
+
 Check the picture below
 
 ![A1](https://user-images.githubusercontent.com/3244951/226496034-d43b4c59-e292-48c8-ab23-c5f7f05fe86f.PNG)
