@@ -1,4 +1,4 @@
-Some helpful information written the original page [Click Here](https://github.com/anxdpanic/plugin.video.youtube/wiki/Personal-API-Keys)
+Some helpful information written in the original page [Click Here](https://github.com/anxdpanic/plugin.video.youtube/wiki/Personal-API-Keys)
 
 [Here video](https://www.youtube.com/watch?v=N18czV5tj5o) for creating YouTube API key 
 You may get new options as the video is a bit old, just skip or continue without values.
