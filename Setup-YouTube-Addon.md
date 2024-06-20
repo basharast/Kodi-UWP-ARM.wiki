@@ -24,7 +24,7 @@ Check the picture below
 
 ## API Page (Kodi)
 For easy submitting these values, first from `YouTube` addon `Settings`
-- Go to ` HTTP Server`
+- Go to ` HTTP Server` (This moved to `Advanced` tab in newer releases)
 - At `Listen on IP` enter your device `IP` 
 - or click on `Select listen IP` then select your device `Local IP`
 - As for `Port` keep it or change it, no specific value
