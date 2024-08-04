@@ -54,4 +54,12 @@ You may need to add your email to the `Test users`
 
 **Note:** login is not required to watch videos you can use the addon without it once you setup the keys
 
+## Expected error 401
+If you received 401 invalid client, try the following
+- Ensure to remove `.apps.googleusercontent.com` from the value
+- Apply and save keys 
+- Restart Kodi
+- Try again
+
+
 Hope this will help.
